@@ -31,7 +31,7 @@ export default function About() {
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-navy-700">
               Koritech Learning Systems is a Kenyan education technology
-              company based in Gilgil, Nakuru County. We help schools
+              company based in Nairobi CBD. We help schools
               modernise how they teach, assess, communicate and present
               themselves — through professional school websites, strong
               branding, CBE-aligned digital resources, digital literacy

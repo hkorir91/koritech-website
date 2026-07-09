@@ -5,7 +5,7 @@ import ServicePage from "@/components/ServicePage";
 export const metadata = {
   title: "School Website Development in Kenya | Koritech Learning Systems",
   description:
-    "Professional school website design and development in Kenya. Modern, mobile-friendly websites for primary, junior and senior schools — with pathways, news, downloads, galleries and training included. Serving Nakuru and all of Kenya.",
+    "Professional school website design and development in Kenya. Modern, mobile-friendly websites for primary, junior and senior schools — with pathways, news, downloads, galleries and training included. Serving schools across all of Kenya.",
   alternates: { canonical: "/school-website-development-kenya" },
   openGraph: {
     title: "School Website Development in Kenya | Koritech",
@@ -71,8 +71,8 @@ export default function SchoolWebsitePage() {
               a: "Yes. We build sites your staff can manage — posting news, uploading photos and updating downloads — and we include hands-on training as part of every project.",
             },
             {
-              q: "Do you build websites for schools outside Nakuru County?",
-              a: "Yes. Koritech is based in Gilgil, Nakuru County, but we build and support school websites across all of Kenya. Most of the process can be handled remotely via phone, email and WhatsApp.",
+              q: "Do you build websites for schools outside Nairobi?",
+              a: "Yes. Yes — Koritech is based in Nairobi CBD, and we build and support school websites across all of Kenya. Most of the process can be handled remotely via phone, email and WhatsApp.",
             },
             {
               q: "Can you register a .sc.ke domain for our school?",

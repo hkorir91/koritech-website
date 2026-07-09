@@ -38,13 +38,14 @@ export default function RootLayout({ children }) {
     "@type": "ProfessionalService",
     name: "Koritech Learning Systems",
     url: "https://koritech.co.ke",
-    email: "hkorir91@gmail.com",
+    email: "info@koritech.co.ke",
+    telephone: "+254786578372",
     description:
       "Education technology company providing school website development, school branding, CBE digital support, digital literacy training, audio-visual integration and assessment tools for Kenyan schools.",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Gilgil",
-      addressRegion: "Nakuru County",
+      addressLocality: "Nairobi",
+      addressRegion: "Nairobi County",
       addressCountry: "KE",
     },
     areaServed: "Kenya",

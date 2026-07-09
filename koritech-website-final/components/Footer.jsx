@@ -35,7 +35,7 @@ export default function Footer() {
             </div>
             <p className="mt-4 text-xs leading-relaxed text-navy-100/70">
               Building Digital Learning Systems for Modern Schools. Based in
-              Gilgil, Nakuru County — serving schools across Kenya.
+              Nairobi CBD — serving schools across Kenya.
             </p>
           </div>
 
@@ -93,13 +93,18 @@ export default function Footer() {
               Contact
             </p>
             <ul className="mt-4 space-y-2.5 text-sm text-navy-100/80">
-              <li>Gilgil, Nakuru County, Kenya</li>
+              <li>Nairobi CBD, Kenya</li>
+              <li>
+                <a href="tel:+254786578372" className="transition-colors hover:text-gold-400">
+                  Call: 0786 578 372
+                </a>
+              </li>
               <li>
                 <a
-                  href="mailto:hkorir91@gmail.com"
+                  href="mailto:info@koritech.co.ke"
                   className="transition-colors hover:text-gold-400"
                 >
-                  hkorir91@gmail.com
+                  info@koritech.co.ke
                 </a>
               </li>
               <li>

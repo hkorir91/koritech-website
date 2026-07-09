@@ -22,7 +22,7 @@ const projects = [
     icon: Palette,
     tag: "Branding",
     title: "School Branding Packages",
-    text: "Logos, admission posters, banners and full identity packages for schools across Nakuru and beyond.",
+    text: "Logos, admission posters, banners and full identity packages for schools across Kenya.",
   },
   {
     icon: FileStack,

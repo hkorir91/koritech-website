@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Mail, MapPin, MessageCircle, Compass, Send } from "lucide-react";
+import { Mail, MapPin, MessageCircle,
+  Phone, Compass, Send } from "lucide-react";
 
 const serviceOptions = [
   "School Website Development",
@@ -56,7 +57,7 @@ export default function Contact() {
         form.message,
       ].join("\n")
     );
-    window.location.href = `mailto:hkorir91@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:info@koritech.co.ke?subject=${subject}&body=${body}`;
   };
 
   const inputClass =
@@ -84,17 +85,26 @@ export default function Contact() {
                 <div>
                   <p className="font-semibold text-white">Koritech Learning Systems</p>
                   <p className="text-sm text-navy-100/85">
-                    Gilgil, Nakuru County, Kenya
+                    Nairobi CBD, Kenya
                   </p>
                 </div>
               </li>
               <li className="flex items-start gap-4">
                 <Mail size={20} className="mt-1 shrink-0 text-gold-400" />
                 <a
-                  href="mailto:hkorir91@gmail.com"
+                  href="mailto:info@koritech.co.ke"
                   className="text-navy-100 transition-colors hover:text-gold-400"
                 >
-                  hkorir91@gmail.com
+                  info@koritech.co.ke
+                </a>
+              </li>
+              <li className="flex items-start gap-4">
+                <Phone size={20} className="mt-1 shrink-0 text-gold-400" />
+                <a
+                  href="tel:+254786578372"
+                  className="text-navy-100 transition-colors hover:text-gold-400"
+                >
+                  0786 578 372
                 </a>
               </li>
               <li className="flex items-start gap-4">
@@ -143,7 +153,7 @@ export default function Contact() {
                 <label htmlFor="organization" className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-navy-700">
                   School / Organization
                 </label>
-                <input id="organization" type="text" value={form.organization} onChange={update("organization")} placeholder="e.g. Gilgil Day Senior School" className={inputClass} />
+                <input id="organization" type="text" value={form.organization} onChange={update("organization")} placeholder="e.g. Mwangaza Hills Senior School" className={inputClass} />
               </div>
               <div>
                 <label htmlFor="phone" className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-navy-700">

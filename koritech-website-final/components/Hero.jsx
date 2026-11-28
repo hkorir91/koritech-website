@@ -17,8 +17,8 @@ export default function Hero() {
             Nairobi CBD · Serving Schools Across Kenya
           </p>
           <h1 className="font-display text-4xl font-extrabold leading-[1.08] text-white sm:text-5xl lg:text-6xl">
-            Modern Digital Solutions for Schools, Teachers and{" "}
-            <span className="text-gold-400">Learning Institutions</span>
+            School Websites and Digital Solutions for{" "}
+            <span className="text-gold-400">Kenyan Schools</span>
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-navy-100">
             Koritech Learning Systems helps Kenyan schools improve learning,

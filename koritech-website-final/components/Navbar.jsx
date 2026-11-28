@@ -4,12 +4,12 @@ import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 
 const links = [
-  { href: "#about", label: "About" },
-  { href: "#services", label: "Services" },
-  { href: "#why-koritech", label: "Why Koritech" },
-  { href: "#portfolio", label: "Portfolio" },
-  { href: "#clients", label: "Who We Serve" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#about", label: "About" },
+  { href: "/#services", label: "Services" },
+  { href: "/#why-koritech", label: "Why Koritech" },
+  { href: "/#portfolio", label: "Portfolio" },
+  { href: "/#clients", label: "Who We Serve" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 export default function Navbar() {
@@ -32,7 +32,7 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <a href="#top" className="flex items-center gap-3">
+        <a href="/" className="flex items-center gap-3">
           <span className="flex h-10 w-10 items-center justify-center rounded-md bg-gold-500 font-display text-xl font-extrabold text-navy-950">
             K
           </span>
@@ -56,7 +56,7 @@ export default function Navbar() {
               {link.label}
             </a>
           ))}
-          <a href="#contact" className="btn-gold !px-5 !py-2.5">
+          <a href="/#contact" className="btn-gold !px-5 !py-2.5">
             Request a School Website
           </a>
         </nav>
@@ -85,7 +85,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="#contact"
+            href="/#contact"
             onClick={() => setOpen(false)}
             className="btn-gold mt-5 w-full"
           >

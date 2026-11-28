@@ -123,7 +123,7 @@ export default function SampleSchoolPage() {
           </span>
         </div>
         <span className="flex items-center gap-1.5">
-          <MapPin size={13} /> Kenya
+          <MapPin size={13} /> Nairobi CBD
         </span>
       </div>
 
@@ -473,7 +473,7 @@ export default function SampleSchoolPage() {
             </div>
             <div className="text-sm text-white/80">
               <p className="flex items-center gap-2">
-                <MapPin size={15} style={{ color: g.amber }} /> P.O. Box 000, Kenya
+                <MapPin size={15} style={{ color: g.amber }} /> P.O. Box 000, Nairobi CBD
               </p>
               <p className="mt-2 flex items-center gap-2">
                 <Phone size={15} style={{ color: g.amber }} /> 0700 000 000

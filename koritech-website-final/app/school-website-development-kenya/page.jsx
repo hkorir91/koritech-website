@@ -72,7 +72,7 @@ export default function SchoolWebsitePage() {
             },
             {
               q: "Do you build websites for schools outside Nairobi?",
-              a: "Yes. Yes — Koritech is based in Nairobi CBD, and we build and support school websites across all of Kenya. Most of the process can be handled remotely via phone, email and WhatsApp.",
+              a: "Yes. Koritech is based in Nairobi CBD, and we build and support school websites across all of Kenya. Most of the process can be handled remotely via phone, email and WhatsApp.",
             },
             {
               q: "Can you register a .sc.ke domain for our school?",

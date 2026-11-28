@@ -1,5 +1,16 @@
 import { ExternalLink, Compass } from "lucide-react";
 
+// Links straight to ExamPilot's most searched pages, with the words teachers
+// search for, so Google connects those searches with exampilot.co.ke
+const LINKS = [
+  { href: "https://exampilot.co.ke/grade-11-exams", label: "Grade 11 exams with marking schemes" },
+  { href: "https://exampilot.co.ke/grade-11-opener-exams-term-1-2027", label: "Grade 11 opener exams Term 1 2027" },
+  { href: "https://exampilot.co.ke/grade-10-exams", label: "Grade 10 CBE exams" },
+  { href: "https://exampilot.co.ke/form-4-exams", label: "Form 4 KCSE exams" },
+  { href: "https://exampilot.co.ke/schemes-of-work-generator", label: "Schemes of work generator" },
+  { href: "https://exampilot.co.ke/papers", label: "Free sample exam papers" },
+];
+
 export default function ExamPilot() {
   return (
     <section className="bg-white py-16 sm:py-20">
@@ -21,9 +32,21 @@ export default function ExamPilot() {
                 designed to help Kenyan teachers create exams, schemes, lesson
                 plans, rubrics, projects, and ready Senior School resources.
               </p>
+              <ul className="mt-5 grid gap-x-6 gap-y-2 sm:grid-cols-2">
+                {LINKS.map((l) => (
+                  <li key={l.href}>
+                    <a
+                      href={l.href}
+                      className="text-sm font-semibold text-navy-800 underline decoration-gold-400 underline-offset-4 hover:text-navy-900"
+                    >
+                      {l.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
             <a
-              href="https://www.exampilot.co.ke"
+              href="https://exampilot.co.ke"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-navy shrink-0"

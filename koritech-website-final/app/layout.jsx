@@ -2,7 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   metadataBase: new URL("https://koritech.co.ke"),
-  title: "Koritech Learning Systems | Digital Solutions for Modern Kenyan Schools",
+  title: "School Websites & Digital Solutions for Kenyan Schools | Koritech",
   description:
     "Koritech Learning Systems provides school website development, school branding, CBE support, digital literacy training, audio-visual integration, assessment tools, and education technology solutions for Kenyan schools.",
   alternates: {
@@ -22,7 +22,7 @@ export const metadata = {
     "Senior School resources Kenya",
   ],
   openGraph: {
-    title: "Koritech Learning Systems | Digital Solutions for Modern Kenyan Schools",
+    title: "School Websites & Digital Solutions for Kenyan Schools | Koritech",
     description:
       "School websites, school branding, CBE digital support, digital literacy training, audio-visual integration and assessment tools for Kenyan schools.",
     url: "https://koritech.co.ke",
@@ -30,6 +30,7 @@ export const metadata = {
     locale: "en_KE",
     type: "website",
   },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }) {
@@ -49,7 +50,9 @@ export default function RootLayout({ children }) {
       addressCountry: "KE",
     },
     areaServed: "Kenya",
-    sameAs: ["https://www.exampilot.co.ke"],
+    logo: "https://koritech.co.ke/logo.png",
+    image: "https://koritech.co.ke/logo.png",
+    sameAs: ["https://exampilot.co.ke"],
     knowsAbout: [
       "School website development",
       "School branding",

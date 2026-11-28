@@ -76,7 +76,7 @@ export default function Footer() {
               ))}
               <li>
                 <a
-                  href="https://www.exampilot.co.ke"
+                  href="https://exampilot.co.ke"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-navy-100/80 transition-colors hover:text-gold-400"

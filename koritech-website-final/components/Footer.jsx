@@ -23,15 +23,15 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-3">
-              <span className="flex h-9 w-9 items-center justify-center rounded-md bg-gold-500 font-display font-extrabold text-navy-950">
-                K
-              </span>
-              <div className="leading-tight">
-                <p className="font-display text-sm font-bold tracking-wide text-white">
-                  KORITECH LEARNING SYSTEMS
-                </p>
-              </div>
+            <div className="inline-flex rounded-lg bg-white px-3 py-1.5">
+              <img
+                src="/logo-full.png"
+                alt="Koritech Learning Systems"
+                width={640}
+                height={323}
+                loading="lazy"
+                className="h-14 w-auto"
+              />
             </div>
             <p className="mt-4 text-xs leading-relaxed text-navy-100/70">
               Building Digital Learning Systems for Modern Schools. Based in

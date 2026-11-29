@@ -190,7 +190,7 @@ export default function SampleSchoolPage() {
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/85">
             Mwangaza Hills Senior School is a centre of academic excellence in
-            Nakuru County, offering all three CBC Senior School pathways with
+            Nairobi, offering all three CBC Senior School pathways with
             modern facilities and a dedicated teaching team.
           </p>
           <div className="mt-9 flex flex-col gap-4 sm:flex-row">
@@ -252,8 +252,8 @@ export default function SampleSchoolPage() {
               A community where every learner finds their pathway
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-neutral-700">
-              Founded in 1978, Mwangaza Hills has grown into one of Nakuru
-              County&apos;s most respected senior schools. We combine strong
+              Founded in 1978, Mwangaza Hills has grown into one of Nairobi&apos;s
+              most respected senior schools. We combine strong
               academic tradition with modern, competency-based learning —
               preparing learners not just for examinations, but for life.
             </p>

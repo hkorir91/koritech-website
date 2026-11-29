@@ -32,18 +32,14 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <a href="/" className="flex items-center gap-3">
-          <span className="flex h-10 w-10 items-center justify-center rounded-md bg-gold-500 font-display text-xl font-extrabold text-navy-950">
-            K
-          </span>
-          <span className="leading-tight">
-            <span className="block font-display text-lg font-bold tracking-wide text-white">
-              KORITECH
-            </span>
-            <span className="block text-[10px] font-semibold uppercase tracking-[0.28em] text-gold-400">
-              Learning Systems
-            </span>
-          </span>
+        <a href="/" className="flex items-center rounded-lg bg-white px-2 py-0.5 shadow-md shadow-navy-950/30" aria-label="Koritech Learning Systems — home">
+          <img
+            src="/logo-full.png"
+            alt="Koritech Learning Systems"
+            width={640}
+            height={323}
+            className="h-14 w-auto"
+          />
         </a>
 
         <nav className="hidden items-center gap-8 lg:flex">
